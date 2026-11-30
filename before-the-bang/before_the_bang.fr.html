@@ -544,9 +544,46 @@ footer p { margin: 0; }
   </div>
 </section>
 
+<section aria-labelledby="h-proof">
+  <div class="prose">
+    <div class="eyebrow">7 · Ce que l'on peut démontrer <span class="tag" style="--c: var(--solid)">vérifié par ordinateur</span> <span class="tag" style="--c: var(--spec)">partie quantique : spéculation</span></div>
+    <h2 id="h-proof">Un ordinateur a vérifié qu'il y a eu un début, et dressé la carte des échappatoires</h2>
+    <p>En 2003, Borde, Guth et Vilenkin ont démontré un théorème frappant : si l'univers est en expansion en moyenne, on ne peut pas remonter indéfiniment les trajectoires des particules et des rayons lumineux. En novembre 2026, nous avons écrit cette démonstration en Lean, un langage dans lequel un ordinateur vérifie chaque étape logique. À notre connaissance, elle n'avait jamais été vérifiée par machine. Les démonstrations sont publiques : <a href="https://github.com/Jrbecart-uo/bgv-lean">github.com/Jrbecart-uo/bgv-lean</a>.</p>
+    <p>Le théorème dit que la description classique a un bord. Il ne dit pas ce qui s'y est passé. Nous avons donc posé la question inverse : s'il n'y a <em>pas</em> eu de début, que faudrait-il à la place ? Pour un univers identique partout et obéissant à la relativité générale, la réponse vérifiée par ordinateur tient en une courte liste.</p>
+  </div>
+  <figure>
+    <img src="quantum_exits.fr.png" alt="Schéma. Un univers en expansion a eu un début, sauf si l'une de trois issues s'applique. Issue 1, espace plat ou ouvert : il faut une énergie exotique provoquant un rebond ; si les champs quantiques limitent l'énergie négative, le rebond dure quelques dizaines de temps de Planck. Issue 2, espace fermé : il faut un espace courbe et une énergie de type vide au rebond ; visible seulement si l'inflation a duré au plus 3 à 5 e-folds au-delà du minimum. Issue 3, autre physique : effet tunnel depuis rien, avec deux propositions aux prédictions opposées." style="width:100%;height:auto;border-radius:4px">
+    <figcaption>Les trois façons d'éviter un début. Les deux premières lignes sont des théorèmes vérifiés par ordinateur. La dernière ajoute des hypothèses de modélisation.</figcaption>
+  </figure>
+  <div class="prose">
+    <p><strong>L'issue fermée laisse une trace.</strong> Un univers fermé qui a rebondi garde un peu de sa courbure. L'inflation l'aplatit, d'un facteur sept environ à chaque « e-fold » d'étirement supplémentaire. La courbure ne serait donc mesurable aujourd'hui que si l'inflation a duré à peine plus que le minimum. Les mesures actuelles ne voient pas de courbure positive et penchent légèrement de l'autre côté. C'est la même fenêtre étroite que l'idée d'une inflation « juste suffisante » de la section 5.</p>
+  </div>
+  <figure>
+    <img src="quantum_curvature.fr.png" alt="Graphique. La courbure de l'espace aujourd'hui chute fortement à chaque e-fold d'inflation supplémentaire. Elle reste au-dessus de la limite actuelle pour moins de 2,8 e-folds supplémentaires, à la portée des relevés de prochaine génération pour moins de 3,5, et au-dessus du plancher fixé par les fluctuations primordiales pour moins de 4,6." style="width:100%;height:auto;border-radius:4px">
+    <figcaption>Courbure laissée par un rebond fermé. Elle n'atteint jamais exactement zéro : ne rien voir ne peut donc jamais exclure cette issue. Dernière mesure : +0,0023 ± 0,0011 (DESI 2025 avec le CMB), du côté ouvert.</figcaption>
+  </figure>
+  <div class="prose">
+    <p><strong>La porte quantique.</strong> Deux des sept récits, la proposition sans bord et la proposition par effet tunnel, décrivent un univers fermé apparaissant « à partir de rien » en traversant une barrière par effet tunnel. Nous avons vérifié le calcul qu'ils partagent. La barrière se termine exactement à la plus petite taille du rebond classique : l'effet tunnel prend la place de la moitié en contraction de ce rebond.</p>
+  </div>
+  <figure>
+    <img src="quantum_barrier.fr.png" alt="Deux graphiques. En haut : la barrière en fonction du rayon de l'univers, positive avant le point de retour et négative au-delà. En bas : sous la barrière, la fonction d'onde sans bord croît et la fonction d'onde par effet tunnel décroît." style="width:100%;height:auto;border-radius:4px">
+    <figcaption>Un univers à partir de rien. Les petits univers sont interdits classiquement. Les deux propositions diffèrent par le comportement de la fonction d'onde dans la région interdite.</figcaption>
+  </figure>
+  <div class="prose">
+    <p>Les deux propositions sont ensuite en désaccord sur le départ de l'univers, par un facteur énorme. Le poids sans bord favorise l'inflation la plus courte possible, donc la plus grande courbure compatible avec des observateurs. Le poids par effet tunnel favorise la plus longue, donc un univers plat au-delà de toute mesure. Notre univers est très plat, ce qui penche vers le signe de l'effet tunnel, à moins qu'autre chose n'impose une longue inflation.</p>
+  </div>
+  <figure>
+    <img src="quantum_weights.fr.png" alt="Graphique. Poids relatif en fonction de la durée de l'inflation. La droite de l'effet tunnel monte et celle de la proposition sans bord descend, chacune d'environ un milliard de puissances de dix tous les trois e-folds. À la durée nécessaire pour la platitude observée, le poids sans bord est réduit de dix puissance moins 1,1 milliard." style="width:100%;height:auto;border-radius:4px">
+    <figcaption>Préférences opposées. Un univers aussi plat que le nôtre est réduit d'environ 10 puissance −1,1 milliard sous le poids sans bord seul, par rapport à l'inflation la plus courte.</figcaption>
+  </figure>
+  <div class="prose">
+    <p><strong>Ce que cela ne montre pas.</strong> Cela ne dit pas quelle proposition est la bonne ; les deux sont contestées parmi les spécialistes. Qu'elles tirent dans des sens opposés est connu depuis des décennies. Le modèle n'a qu'une seule pièce mobile, la taille de l'univers. Et rien de tout cela n'explique pourquoi l'univers a commencé si lisse. L'ordinateur a vérifié la logique, pas la physique : chaque hypothèse est listée avec les démonstrations.</p>
+  </div>
+</section>
+
 <section aria-labelledby="h-bet">
   <div class="prose">
-    <div class="eyebrow">7 · Un pari <span class="tag" style="--c: var(--spec)">avis personnel</span></div>
+    <div class="eyebrow">8 · Un pari <span class="tag" style="--c: var(--spec)">avis personnel</span></div>
     <h2 id="h-bet">Où je mettrais mon argent, pour l'instant</h2>
   </div>
   <ul class="bet">
